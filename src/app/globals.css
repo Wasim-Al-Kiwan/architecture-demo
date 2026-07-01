@@ -1,26 +1,184 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0e0e0c;
+  --surface: #171713;
+  --surface-elevated: #1e1e19;
+  --gold: #c7a76c;
+  --gold-dim: #a08850;
+  --beige: #e8dfcf;
+  --muted: #9c9c92;
+  --light: #f7f3ea;
+  --border: rgba(199, 167, 108, 0.12);
+  --border-strong: rgba(199, 167, 108, 0.28);
 }
 
 @theme inline {
   --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-gold: var(--gold);
+  --color-gold-dim: var(--gold-dim);
+  --color-beige: var(--beige);
+  --color-muted: var(--muted);
+  --color-light: var(--light);
+  --color-border: var(--border);
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-dm-sans);
+  --font-arabic: var(--font-ibm-arabic);
+  --font-arabic-display: var(--font-el-messiri);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--beige);
+  font-family: var(--font-dm-sans), system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+}
+
+[dir="rtl"] body {
+  font-family: var(--font-ibm-arabic), system-ui, sans-serif;
+  line-height: 1.8;
+  letter-spacing: 0;
+}
+
+.font-serif {
+  font-family: var(--font-playfair), Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+[dir="rtl"] .font-serif {
+  font-family: var(--font-el-messiri), var(--font-ibm-arabic), serif;
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3 {
+  line-height: 1.4;
+}
+
+::selection {
+  background: rgba(199, 167, 108, 0.3);
+  color: var(--light);
+}
+
+.glass {
+  background: rgba(14, 14, 12, 0.82);
+  backdrop-filter: blur(20px) saturate(1.2);
+  -webkit-backdrop-filter: blur(20px) saturate(1.2);
+  border-bottom: 1px solid var(--border);
+}
+
+.section-padding {
+  padding-inline: 1.25rem;
+  padding-block: 4.5rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding-inline: 2.5rem;
+    padding-block: 6.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-padding {
+    padding-inline: 4rem;
+    padding-block: 7.5rem;
+  }
+}
+
+.container-wide {
+  max-width: 1320px;
+  margin-inline: auto;
+  width: 100%;
+}
+
+.container-narrow {
+  max-width: 760px;
+  margin-inline: auto;
+  width: 100%;
+}
+
+.label {
+  font-size: 0.6875rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+[dir="rtl"] .label {
+  letter-spacing: 0.05em;
+  text-transform: none;
+  font-size: 0.75rem;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--light) 0%, var(--gold) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.image-placeholder {
+  background: linear-gradient(145deg, #1a1a16 0%, #242019 45%, #141412 100%);
+}
+
+.editorial-rule {
+  width: 3rem;
+  height: 1px;
+  background: var(--gold);
+}
+
+.line-accent::before {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 1px;
+  background: var(--gold);
+  margin-bottom: 1.25rem;
+}
+
+[dir="rtl"] .line-accent::before {
+  margin-inline-start: auto;
+}
+
+.prose-body {
+  color: color-mix(in srgb, var(--beige) 85%, transparent);
+  line-height: 1.75;
+  font-size: 1.0625rem;
+}
+
+[dir="rtl"] .prose-body {
+  line-height: 1.9;
+  font-size: 1.0625rem;
+}
+
+input,
+textarea {
+  font-family: inherit;
+}
+
+.grain::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 128px 128px;
 }

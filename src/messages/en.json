@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "title": "Atelier Forma | Architecture & Interior Design Portfolio Demo",
+    "description": "A premium bilingual portfolio demo for architecture and interior design studios."
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "services": "Services",
+    "presentation": "Project Presentation",
+    "contact": "Contact",
+    "requestDemo": "Contact Wasim",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "hero": {
+    "eyebrow": "Atelier Forma",
+    "badge": "Portfolio demo for design studios",
+    "headline": "Designing Spaces That Speak Before Words",
+    "subtitle": "A premium bilingual portfolio built to help architecture and interior design offices win client trust — before the first meeting.",
+    "ctaProjects": "View Projects",
+    "ctaCustom": "Request Your Studio Version",
+    "scroll": "Scroll",
+    "stat1": "Bilingual EN / AR with full RTL",
+    "stat1Value": "2",
+    "stat2": "Structured project case studies",
+    "stat2Value": "8+",
+    "stat3": "Ready to customize for your office",
+    "stat3Value": "48h"
+  },
+  "intro": {
+    "label": "About This Demo",
+    "title": "A Studio Website Built to Sell Your Design Vision",
+    "text": "Atelier Forma is a demonstration website showcasing how architecture and interior design offices can present their work with the clarity, elegance, and structure that high-value clients expect. Every section is designed to convert project photography into professional storytelling.",
+    "note": "Built as a sales demo — fully customizable with your studio name, logo, projects, and bilingual content."
+  },
+  "servicesPreview": {
+    "label": "Capabilities",
+    "title": "What This Portfolio Can Do",
+    "viewAll": "Explore All Services"
+  },
+  "featuredProjects": {
+    "label": "Selected Work",
+    "title": "Featured Projects",
+    "viewAll": "View All Projects",
+    "viewProject": "View Project"
+  },
+  "clientPresentation": {
+    "label": "Client Presentation",
+    "title": "Present Your Work With Confidence",
+    "text": "Turn scattered project images into a structured presentation that builds trust and helps clients understand your design value.",
+    "cta": "See How It Works"
+  },
+  "designProcess": {
+    "label": "Process",
+    "title": "From Vision to Digital Presence"
+  },
+  "materials": {
+    "label": "Materials",
+    "title": "Texture & Palette",
+    "subtitle": "A moodboard of finishes that define luxury interiors"
+  },
+  "testimonials": {
+    "label": "Testimonials",
+    "title": "What Studios Say"
+  },
+  "finalCta": {
+    "label": "For Design Studios",
+    "title": "Want a version customized for your studio?",
+    "subtitle": "Send your studio name, logo, and project photos. We prepare a tailored digital presentation you can share with clients immediately.",
+    "whatsapp": "Message on WhatsApp",
+    "contact": "Start Your Brief"
+  },
+  "studioCta": {
+    "label": "For Architecture & Interior Offices",
+    "title": "Ready to present your studio like this?",
+    "subtitle": "This demo becomes your office's portfolio — your brand, your projects, your bilingual client experience.",
+    "whatsapp": "WhatsApp Us",
+    "contact": "Request a Custom Demo"
+  },
+  "projects": {
+    "label": "Portfolio",
+    "title": "Projects",
+    "subtitle": "A curated selection of architecture and interior design case studies.",
+    "all": "All",
+    "residential": "Residential",
+    "commercial": "Commercial",
+    "hospitality": "Hospitality",
+    "landscape": "Landscape",
+    "noResults": "No projects found in this category.",
+    "area": "Area",
+    "year": "Year",
+    "location": "Location",
+    "category": "Category"
+  },
+  "projectDetail": {
+    "overview": "Project Overview",
+    "challenge": "Design Challenge",
+    "solution": "Design Solution",
+    "materials": "Materials Palette",
+    "gallery": "Image Gallery",
+    "services": "Services Provided",
+    "beforeAfter": "Before & After",
+    "before": "Before",
+    "after": "After",
+    "cta": "Get This for Your Studio",
+    "ctaTitle": "Present your projects with this level of clarity",
+    "ctaSubtitle": "We build a custom version with your studio identity, case studies, and bilingual client experience.",
+    "seePresentation": "See How Studios Use This",
+    "backToProjects": "Back to Projects"
+  },
+  "servicesPage": {
+    "label": "Services",
+    "title": "A Digital Portfolio Built for Design Studios",
+    "subtitle": "Everything your architecture or interior design office needs to present work professionally and win client trust.",
+    "customization": {
+      "label": "Customization",
+      "title": "Built as a Demo, Ready for Your Studio",
+      "text": "Atelier Forma is a demo concept website. It can be customized with your studio name, logo, projects, colors, and services — without losing the premium feel you see here."
+    }
+  },
+  "presentationPage": {
+    "label": "Project Presentation",
+    "title": "Your Projects Are Your Best Sales Tool",
+    "subtitle": "A structured portfolio turns finished work into client confidence — and helps architecture offices close faster.",
+    "heroValue": "Studios using structured case studies report clearer client conversations and stronger first impressions.",
+    "why": {
+      "title": "Why Presentation Wins Projects",
+      "text": "High-value clients choose studios they trust. When your work is presented as a clear story — challenge, concept, solution, materials — you stop competing on price and start leading on expertise."
+    },
+    "before": {
+      "title": "Before",
+      "subtitle": "Scattered social media posts",
+      "items": [
+        "Random Instagram grids with no narrative",
+        "Clients can't find specific project details",
+        "No context for design decisions",
+        "Difficult to share professionally",
+        "First impression feels informal"
+      ]
+    },
+    "after": {
+      "title": "After",
+      "subtitle": "Structured portfolio presentation",
+      "items": [
+        "Dedicated case study for each project",
+        "Challenge and solution clearly explained",
+        "Materials, area, and services documented",
+        "Easy to share via link before meetings",
+        "Professional digital presence that builds trust"
+      ]
+    },
+    "includes": {
+      "title": "What Each Project Page Can Include",
+      "items": {
+        "concept": "Concept & Overview",
+        "challenge": "Design Challenge",
+        "solution": "Design Solution",
+        "gallery": "Image Gallery",
+        "materials": "Materials Palette",
+        "area": "Project Area",
+        "location": "Location",
+        "services": "Services Provided",
+        "beforeAfter": "Before & After"
+      }
+    },
+    "benefits": {
+      "title": "How This Helps Your Office",
+      "items": [
+        "Stronger first impression with potential clients",
+        "Easier sharing during pitches and follow-ups",
+        "More trust before the first site visit",
+        "Better explanation of design value and process",
+        "Professional digital presence that reflects your studio quality"
+      ]
+    },
+    "comparison": {
+      "left": "Scattered social media posts",
+      "right": "Structured portfolio presentation",
+      "leftCaption": "Instagram · WhatsApp folders · PDF dumps",
+      "rightCaption": "Case study · Gallery · Materials · Share link"
+    },
+    "cta": "Request Your Studio Version",
+    "midCta": {
+      "title": "Stop losing projects to informal presentations",
+      "text": "Send us your studio details and project photos. We deliver a polished portfolio your team can share with every new client."
+    }
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Contact Wasim Al-Kiwan",
+    "subtitle": "Ready to customize this demo for your studio? Send your studio name, logo, and a few project photos, and we can prepare a tailored version.",
+    "intro": "This architecture and interior design portfolio demo can be customized for your office — your brand, projects, and bilingual client experience.",
+    "note": "Reach out directly via WhatsApp or email. No contact form is active in this demo.",
+    "whatsapp": "Chat on WhatsApp",
+    "email": "Email",
+    "phone": "Phone",
+    "website": "Website"
+  },
+  "footer": {
+    "demoNotice": "This is a customizable architecture and interior design portfolio demo by Wasim Al-Kiwan.",
+    "demoConcept": "Atelier Forma is a demo concept website. It can be customized with your studio name, logo, projects, colors, and services.",
+    "quickLinks": "Quick Links",
+    "contact": "Contact Wasim",
+    "rights": "Demo content only."
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "readMore": "Read More"
+  }
+}
